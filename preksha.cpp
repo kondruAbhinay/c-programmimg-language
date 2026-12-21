@@ -2,6 +2,6 @@
 using namespace std;
 int main()
 {
-    cout<<"love you ."<<endl;
+    cout<<"loveeeeeeeeeeeee youuuuuuuuuuuuuuuuuuu ."<<endl;
     return 0;
 }
